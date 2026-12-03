@@ -51,7 +51,7 @@ const Showdata = () => {
   };
 
   return (
-    <div className="p-6 bg-gray-100 min-h-screen">
+    <div className="min-h-screen p-6 bg-gray-100">
       <div className="mb-6 text-center">
         <h2 className="text-3xl font-semibold text-gray-800">
           Manual Reset: {manualReset === 1 ? "Activated" : "Not Activated"}
@@ -72,7 +72,7 @@ const Showdata = () => {
       </div>
 
       <div className="flex justify-center text-black">
-        <div className="stats stats-vertical lg:stats-horizontal shadow-xl rounded-lg p-6 bg-indigo-50 text-black">
+        <div className="p-6 text-black rounded-lg shadow-xl stats stats-vertical lg:stats-horizontal bg-indigo-50">
           <div className="stat">
             <div className="stat-title">MQ2</div>
             <div className="stat-value">{sensors.MQ2}</div>

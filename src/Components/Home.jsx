@@ -13,7 +13,7 @@ const Home = () => {
   });
 
   const [profile, setProfile] = useState({
-    userName: 'John Doe',
+    userName: 'John Doggy ',
     profilePicture: 'https://www.w3schools.com/howto/img_avatar.png',
   });
 
@@ -47,9 +47,9 @@ const Home = () => {
 
   
   return (
-    <div className="min-h-screen bg-gradient-to-r from-blue-500 via-indigo-500 to-purple-600 p-6">
+    <div className="min-h-screen p-6 bg-gradient-to-r from-blue-500 via-indigo-500 to-purple-600">
       {/* Profile Section */}
-      <div className="bg-white p-6 rounded-xl shadow-lg mb-8">
+      <div className="p-6 mb-8 bg-white shadow-lg rounded-xl">
         <div className="flex items-center justify-between">
           <div className="flex items-center space-x-4">
             {/* Profile Picture */}
@@ -57,9 +57,9 @@ const Home = () => {
               <img
                 src={profile.profilePicture}
                 alt="User Avatar"
-                className="w-24 h-24 rounded-full border-4 border-white shadow-md"
+                className="w-24 h-24 border-4 border-white rounded-full shadow-md"
               />
-              <label className="absolute bottom-0 right-0 bg-primary text-white p-1 rounded-full cursor-pointer">
+              <label className="absolute bottom-0 right-0 p-1 text-white rounded-full cursor-pointer bg-primary">
                 <input
                   type="file"
                   className="hidden"
@@ -76,20 +76,20 @@ const Home = () => {
                 name="userName"
                 value={profile.userName}
                 onChange={handleProfileChange}
-                className="input input-bordered text-xl font-semibold w-48 text-center"
+                className="w-48 text-xl font-semibold text-center input input-bordered"
                 placeholder="Enter your name"
               />
             </div>
           </div>
           {/* Profile Actions */}
           <div>
-            <button className="btn btn-accent text-white px-6 py-2 text-lg">Edit Profile</button>
+            <button className="px-6 py-2 text-lg text-white btn btn-accent">Edit Profile</button>
           </div>
         </div>
       </div>
 
       {/* Header Section */}
-      <h2 className="text-3xl font-bold text-center text-white mb-8 animate__animated animate__fadeInUp">Sensor Dashboard</h2>
+      <h2 className="mb-8 text-3xl font-bold text-center text-white animate__animated animate__fadeInUp">Sensor Dashboard</h2>
 
 
 
